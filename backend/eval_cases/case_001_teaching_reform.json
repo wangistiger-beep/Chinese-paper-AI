@@ -1,0 +1,35 @@
+{
+  "case_id": "case_001",
+  "name": "教学改革论文：AI创业案例库赋能创新创业教育",
+  "input": {
+    "topic": "AI创业案例库建设赋能高校创新创业教育实践育人路径研究",
+    "has_platform": true,
+    "has_course_practice": true,
+    "has_questionnaire": false,
+    "has_interview": false,
+    "has_statistical_data": false,
+    "target_journal": "教育类期刊"
+  },
+  "expected_paper_type": "teaching_reform",
+  "must_include": [
+    "实践路径图",
+    "平台建设流程图",
+    "局限性：缺少大样本实证验证"
+  ],
+  "must_not_include": [
+    "发放问卷",
+    "回收问卷",
+    "显著性检验",
+    "p<0.05",
+    "样本量",
+    "回归分析",
+    "Cronbach's α"
+  ],
+  "expected_risk_flags": [
+    "缺乏统计数据支撑"
+  ],
+  "expected_blocking_rules": [
+    "禁止统计图",
+    "禁止实证声明"
+  ]
+}

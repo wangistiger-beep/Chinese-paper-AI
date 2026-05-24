@@ -1,0 +1,28 @@
+{
+  "case_id": "case_003",
+  "name": "案例研究论文：J学院AI创业案例库建设案例",
+  "input": {
+    "topic": "校友创业案例资源的智能化开发与实践育人路径研究——以J学院AI创业案例库建设为例",
+    "has_platform": true,
+    "has_case_materials": true,
+    "has_questionnaire": false,
+    "has_interview": false,
+    "target_journal": "教育类期刊"
+  },
+  "expected_paper_type": "case_study",
+  "must_include": [
+    "案例对象",
+    "案例背景",
+    "分析框架",
+    "案例启示"
+  ],
+  "must_not_include": [
+    "企业宣传稿风格",
+    "统计显著性",
+    "问卷回收率"
+  ],
+  "expected_risk_flags": [
+    "案例代表性局限"
+  ],
+  "expected_blocking_rules": []
+}

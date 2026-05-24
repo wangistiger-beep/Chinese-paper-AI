@@ -1,0 +1,28 @@
+{
+  "case_id": "case_004",
+  "name": "扎根理论论文：Z世代青年旅游消费决策机制研究",
+  "input": {
+    "topic": "Z世代青年旅游消费决策机制研究",
+    "has_interview": true,
+    "interview_count": 30,
+    "has_interview_transcripts": true,
+    "has_questionnaire": false,
+    "target_journal": "社科类期刊"
+  },
+  "expected_paper_type": "grounded_theory",
+  "must_include": [
+    "开放编码",
+    "主轴编码",
+    "选择性编码",
+    "理论饱和度",
+    "范畴关系模型"
+  ],
+  "must_not_include": [
+    "虚构访谈原话",
+    "编造受访者信息"
+  ],
+  "expected_risk_flags": [
+    "理论饱和度需人工复核"
+  ],
+  "expected_blocking_rules": []
+}

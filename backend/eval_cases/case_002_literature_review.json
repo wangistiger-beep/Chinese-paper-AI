@@ -1,0 +1,31 @@
+{
+  "case_id": "case_002",
+  "name": "文献综述论文：生成式AI赋能高校创新创业教育研究综述",
+  "input": {
+    "topic": "生成式人工智能赋能高校创新创业教育研究综述",
+    "has_any_data": false,
+    "wants_review_only": true,
+    "target_journal": "教育类期刊"
+  },
+  "expected_paper_type": "literature_review",
+  "must_include": [
+    "检索策略",
+    "主题聚类",
+    "研究脉络",
+    "未来展望"
+  ],
+  "must_not_include": [
+    "问卷",
+    "访谈",
+    "数据表明",
+    "显著性",
+    "N="
+  ],
+  "expected_risk_flags": [
+    "依赖文献质量"
+  ],
+  "expected_blocking_rules": [
+    "禁止实证声明",
+    "禁止数据声明"
+  ]
+}

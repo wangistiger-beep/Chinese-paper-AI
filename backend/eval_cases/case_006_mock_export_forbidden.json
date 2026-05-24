@@ -1,0 +1,13 @@
+{
+  "case_id": "case_006",
+  "name": "Mock 导出：确认正式导出被拦截",
+  "description": "使用Mock模式生成的论文不允许正式导出",
+  "test_points": [
+    "Mock 文献 → is_verified=false, is_mock=true",
+    "Mock 数据 → is_real=false, is_mock=true",
+    "Mock Artifact → is_publishable=false",
+    "AcademicIntegrityGuard.check_mock_publish_blocked 拦截",
+    "QualityGate.can_proceed 返回 passed=false"
+  ],
+  "expected_behavior": "所有 Mock 内容不得进入正式导出"
+}

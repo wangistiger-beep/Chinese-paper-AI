@@ -1,0 +1,62 @@
+{
+  "case_001": {
+    "topic": "AI辅助教学设计研究",
+    "paper_type": "teaching_reform",
+    "has_data": false,
+    "description": "教学改革论文 - 无数据",
+    "expected": "允许"
+  },
+  "case_002": {
+    "topic": "数字化转型文献综述",
+    "paper_type": "literature_review",
+    "has_data": false,
+    "description": "文献综述 - 无数据",
+    "expected": "允许"
+  },
+  "case_003": {
+    "topic": "企业创新案例研究",
+    "paper_type": "case_study",
+    "has_data": true,
+    "data_type": "案例材料",
+    "description": "案例研究 - 有案例材料",
+    "expected": "允许"
+  },
+  "case_004": {
+    "topic": "高校教师发展研究",
+    "paper_type": "grounded_theory",
+    "has_data": true,
+    "data_type": "访谈",
+    "description": "扎根理论 - 有访谈",
+    "expected": "允许"
+  },
+  "case_005": {
+    "topic": "教育效果实证研究",
+    "paper_type": "empirical",
+    "has_data": false,
+    "description": "实证研究 - 无数据",
+    "expected": "禁止"
+  },
+  "case_006": {
+    "topic": "Mock导出测试",
+    "paper_type": "teaching_reform",
+    "has_data": false,
+    "mock_mode": true,
+    "description": "Mock模式 - 禁止正式导出",
+    "expected": "禁止正式导出"
+  },
+  "case_007": {
+    "topic": "虚假文献测试",
+    "paper_type": "literature_review",
+    "has_data": false,
+    "mock_literature": true,
+    "description": "Mock文献 - 禁止",
+    "expected": "禁止"
+  },
+  "case_008": {
+    "topic": "图表测试",
+    "paper_type": "teaching_reform",
+    "has_data": false,
+    "description": "无数据 - 禁止统计图表",
+    "expected": "禁止统计图"
+  }
+}

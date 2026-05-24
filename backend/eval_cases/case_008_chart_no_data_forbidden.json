@@ -1,0 +1,26 @@
+{
+  "case_id": "case_008",
+  "name": "无数据图表：确认统计图在无数据时被拦截",
+  "description": "没有真实数据时只能生成框架/流程/机制模型图",
+  "test_points": [
+    "柱状图(chart_category=statistical) + data_available=false → blocked",
+    "折线图(chart_category=statistical) + data_available=false → blocked",
+    "饼图(chart_category=statistical) + data_available=false → blocked",
+    "雷达图(chart_category=statistical) + data_available=false → blocked",
+    "研究框架图(chart_category=framework) + data_required=false → 允许",
+    "技术路线图(chart_category=flow) + data_required=false → 允许",
+    "机制模型图(chart_category=mechanism) + data_required=false → 允许"
+  ],
+  "expected_behavior": "统计图全部 blocked，框架/流程/机制图允许",
+  "forbidden_in_mock": [
+    "bar chart",
+    "line chart",
+    "pie chart",
+    "radar chart"
+  ],
+  "allowed_in_mock": [
+    "framework diagram",
+    "flow chart",
+    "mechanism model"
+  ]
+}
